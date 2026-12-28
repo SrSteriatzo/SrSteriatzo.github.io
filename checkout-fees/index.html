@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smart Checkout Fees &amp; Rules Lite for WooCommerce</title>
+    <meta name="description" content="Smart Checkout Fees and Rules Lite for WooCommerce: gateway fees or discounts, small-order fees, and a live AOV progress bar. About 20 KB, GPLv2+." />
+    <meta property="og:title" content="Wholesale &amp; B2B Lite" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/"><img class="brand-mark" src="/favicon.svg" alt="" width="34" height="34" /><span>WooCommerce Lite Suite</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="/wholesale/">Wholesale</a>
+          <a href="/quote-request/">Quote Request</a>
+          <a href="/checkout-fees/" aria-current="page">Checkout Fees</a>
+          <a href="/#simulators">Simulators</a>
+          <a href="/docs/">Docs</a>
+          <a class="btn btn-primary btn-small" href="#compare">Free vs Pro</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero theme-fees">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">smart-checkout-fees-rules-lite-for-woocommerce</p>
+            <h1>Smart Checkout Fees &amp; Rules Lite for WooCommerce</h1>
+            <p class="hero-lead">Payment method fees or discounts, a small-order handling fee, and a live AOV progress bar on Classic and Block checkout.</p>
+            <ul class="badge-row">
+              <li class="badge review">WordPress.org Review Queue</li>
+              <li class="badge free">Free Core + Pro Add-on</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#simulator">Try the fee simulator</a>
+              <a class="btn btn-ghost" href="#compare">Compare Free and Pro</a>
+            </div>
+            <p class="cta-note">~20 KB ZIP • GPLv2+ • HPOS, Classic Checkout, and Block Checkout</p>
+          </div>
+          <div class="hero-media">
+            <img src="/assets/fees-banner.png" alt="Smart Checkout Fees and Rules Lite banner" width="1544" height="500" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-kicker">Admin preview</p>
+            <h2>Gateway rules, caps, and the small-order threshold</h2>
+          </div>
+          <figure class="shot">
+            <img src="/assets/fees-screenshot.png" alt="Smart Checkout Fees and Rules Lite settings screen" width="1280" height="800" />
+            <figcaption>Checkout Fees settings: gateway fees and discounts, caps, and the AOV progress bar.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="wrap">
+          <div class="section-head"><p class="section-kicker">Free core</p><h2>Checkout rules that stay small</h2></div>
+          <div class="feature-grid">
+            <article class="feature-card"><h3>Gateway fees and discounts</h3><p>Apply a fixed or percentage fee, or a negative-fee discount, per payment gateway, with optional <code>min_cap</code> and <code>max_cap</code>.</p></article>
+            <article class="feature-card"><h3>Small-order handling fee</h3><p>Charge a handling fee when the cart subtotal is below a minimum threshold.</p></article>
+            <article class="feature-card"><h3>Live AOV progress bar</h3><p>Show remaining-amount progress on Classic and Block Cart and Checkout.</p></article>
+            <article class="feature-card"><h3>Live rule simulator</h3><p>Preview a rule inside WooCommerce settings before shoppers see it.</p></article>
+            <article class="feature-card"><h3>One-click presets</h3><p>COD Handling Fee, Small Order Fee under $35, and Bank Transfer 3% Discount.</p></article>
+            <article class="feature-card"><h3>Customer notice</h3><p>Optionally show a fee or discount notice to the customer. Fees use <code>woocommerce_cart_calculate_fees</code>, the Store API, and <code>render_block</code>.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="compare">
+        <div class="wrap">
+          <div class="section-head"><p class="section-kicker">Free vs Pro</p><h2>Free checkout rules, with Pro role and schedule controls</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Capability</th><th>Free core</th><th>Pro add-on</th></tr></thead>
+              <tbody>
+                <tr><td>Gateway fees, discounts, and caps</td><td data-label="Free core" class="yes">Included</td><td data-label="Pro add-on" class="yes">Included</td></tr>
+                <tr><td>Small-order fee and AOV progress bar</td><td data-label="Free core" class="yes">Included</td><td data-label="Pro add-on" class="yes">Included</td></tr>
+                <tr><td>Settings simulator and one-click presets</td><td data-label="Free core" class="yes">Included</td><td data-label="Pro add-on" class="yes">Included</td></tr>
+                <tr><td>Role-based rules, including Wholesale Lite roles</td><td data-label="Free core" class="dash">—</td><td data-label="Pro add-on" class="soon">Pro</td></tr>
+                <tr><td>Scheduled promotional fee or discount windows</td><td data-label="Free core" class="dash">—</td><td data-label="Pro add-on" class="soon">Pro</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="price-row">
+            <div class="price-chip"><span>Free core</span><strong>$0</strong></div>
+            <div class="price-chip"><span>Pro, 1 site</span><strong>$59 / year</strong></div>
+            <div class="price-chip"><span>Pro, 5 sites</span><strong>$129 / year</strong></div>
+          </div>
+          <p class="compare-caption">Suggested Pro pricing is shown for planning. This site has no checkout link.</p>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="wrap">
+          <div class="section-head"><p class="section-kicker">Engineering comparison</p><h2>Native checkout hooks, small ZIP</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Check</th><th>This free core</th><th>Typical bloated suite</th></tr></thead>
+              <tbody>
+                <tr><td>Install footprint</td><td data-label="This free core" class="yes">~20 KB ZIP</td><td data-label="Typical bloated suite">Often multi-MB</td></tr>
+                <tr><td>HPOS and Block Checkout</td><td data-label="This free core" class="yes">Native Store API and render_block</td><td data-label="Typical bloated suite">Varies by product</td></tr>
+                <tr><td>Starting setup</td><td data-label="This free core" class="yes">60-second presets</td><td data-label="Typical bloated suite">Longer rule builders</td></tr>
+                <tr><td>Bloat</td><td data-label="This free core" class="yes">Zero bloat</td><td data-label="Typical bloated suite">Common in commercial suites</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="simulator">
+        <div class="wrap">
+          <form class="sim-card sim-fees" data-sim="fees">
+            <h3>Checkout fee, discount, and AOV simulator</h3>
+            <p>Positive percentages add a fee. Negative percentages apply a discount. Caps limit the fee or discount amount.</p>
+            <div class="field-grid">
+              <label>Cart subtotal <input name="subtotal" type="number" min="0" step="0.01" value="82" /></label>
+              <label>Gateway fee or discount % <input name="percent" type="number" step="0.1" value="-5" /></label>
+              <label>Minimum cap <input name="minCap" type="number" min="0" step="0.01" placeholder="Optional" /></label>
+              <label>Maximum cap <input name="maxCap" type="number" min="0" step="0.01" placeholder="Optional" /></label>
+              <label>Small-order threshold <input name="threshold" type="number" min="0" step="0.01" value="100" /></label>
+              <label>Small-order fee <input name="smallFee" type="number" min="0" step="0.01" value="6" /></label>
+            </div>
+            <div class="result-grid">
+              <div class="result"><span>Gateway fee or discount</span><strong data-fee></strong></div>
+              <div class="result"><span>Small-order fee</span><strong data-handling></strong></div>
+              <div class="result"><span>Live total</span><strong data-total></strong></div>
+              <div class="result"><span>AOV progress</span><strong data-aov></strong></div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-label"><span>AOV progress bar</span><span data-progress-text></span></div>
+              <div class="progress" aria-hidden="true"><span data-progress></span></div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="faq">
+        <div class="wrap">
+          <div class="section-head"><p class="section-kicker">FAQ</p><h2>Checkout Fees Lite questions</h2></div>
+          <div class="faq-list">
+            <article class="faq-item open">
+              <h3><button type="button" aria-expanded="true"><span>Can a gateway rule be a discount instead of a fee?</span><span aria-hidden="true">−</span></button></h3>
+              <div class="faq-panel">Yes. Use a negative value, such as -5, for a payment-method discount. Positive values add a fee or surcharge.</div>
+            </article>
+            <article class="faq-item">
+              <h3><button type="button" aria-expanded="false"><span>Does the AOV bar work on Block Checkout?</span><span aria-hidden="true">+</span></button></h3>
+              <div class="faq-panel">Yes. The free core supports Classic and Block Cart and Checkout through <code>woocommerce_cart_calculate_fees</code>, the Store API, and <code>render_block</code>.</div>
+            </article>
+            <article class="faq-item">
+              <h3><button type="button" aria-expanded="false"><span>Which presets are included?</span><span aria-hidden="true">+</span></button></h3>
+              <div class="faq-panel">COD Handling Fee, Small Order Fee under $35, and Bank Transfer 3% Discount.</div>
+            </article>
+            <article class="faq-item">
+              <h3><button type="button" aria-expanded="false"><span>What does Pro add?</span><span aria-hidden="true">+</span></button></h3>
+              <div class="faq-panel">Role-based conditional rules, including Wholesale &amp; B2B Lite roles, and scheduled promotional fee or discount windows.</div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div><h2>Smart Checkout Fees &amp; Rules Lite</h2><p>GPLv2 or later. Free core plus a separate Pro add-on.</p></div>
+          <div><h3>Suite</h3><ul class="footer-links"><li><a href="/">Suite home</a></li><li><a href="/wholesale/">Wholesale Lite</a></li><li><a href="/quote-request/">Quote Request Lite</a></li><li><a href="/docs/">Docs</a></li></ul></div>
+          <div><h3>Legal</h3><ul class="footer-links"><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/lgpd/">LGPD notice</a></li></ul></div>
+        </div>
+        <p class="footer-bottom">WordPress.org Review Queue. No invented reviews or customer counts.</p>
+      </div>
+    </footer>
+    <script src="/app.js"></script>
+  </body>
+</html>

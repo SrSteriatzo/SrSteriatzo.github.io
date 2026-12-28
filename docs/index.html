@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Docs and setup guides · WooCommerce Lite Suite</title>
+    <meta name="description" content="Setup guides for HPOS and Block Checkout compatibility, 60-second presets, and hiding prices for guests." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/"><img class="brand-mark" src="/favicon.svg" alt="" width="34" height="34" /><span>WooCommerce Lite Suite</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="/wholesale/">Wholesale</a>
+          <a href="/quote-request/">Quote Request</a>
+          <a href="/checkout-fees/">Checkout Fees</a>
+          <a href="/#simulators">Simulators</a>
+          <a href="/docs/" aria-current="page">Docs</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Documentation</p>
+          <h1>Setup guides for the free cores</h1>
+          <p>These notes follow the published plugin behavior. They are not a substitute for each plugin’s WordPress admin screens.</p>
+        </div>
+
+        <article class="legal-card" id="hpos" style="max-width:none;margin-bottom:18px;">
+          <h2>HPOS and Block Checkout compatibility</h2>
+          <p>All three free cores are built for WooCommerce High-Performance Order Storage and Cart and Checkout Blocks.</p>
+          <ul>
+            <li><strong>Wholesale &amp; B2B Lite</strong> declares <code>custom_order_tables</code> and <code>cart_checkout_blocks</code>, and validates MOQ and minimum cart subtotals through the Store API. It has been tested with WordPress 7.2 and WooCommerce 11.4.1.</li>
+            <li><strong>Quote Request &amp; Catalog Lite</strong> stores quote requests as native WooCommerce orders under <code>wc-quote-requested</code>, which stays HPOS-safe.</li>
+            <li><strong>Smart Checkout Fees &amp; Rules Lite</strong> applies fees through <code>woocommerce_cart_calculate_fees</code>, the Store API, and <code>render_block</code>, covering Classic and Block Cart and Checkout.</li>
+          </ul>
+        </article>
+
+        <article class="legal-card" id="presets" style="max-width:none;margin-bottom:18px;">
+          <h2>60-second preset setup</h2>
+          <p>Use a preset when you want a working starting rule, then adjust the numbers for your catalog.</p>
+          <h3>Wholesale &amp; B2B Lite</h3>
+          <ol>
+            <li>Install and activate the plugin with WooCommerce active.</li>
+            <li>Open WooCommerce &gt; Wholesale Lite.</li>
+            <li>Choose Boutique 15% / $100, Standard 20% / $250, or Distributor 30% / $500.</li>
+            <li>Assign wholesale buyers to <code>wholesale_customer</code> or another selected role.</li>
+          </ol>
+          <h3>Smart Checkout Fees &amp; Rules Lite</h3>
+          <ol>
+            <li>Open WooCommerce &gt; Checkout Fees.</li>
+            <li>Apply COD Handling Fee, Small Order Fee under $35, or Bank Transfer 3% Discount.</li>
+            <li>Use the settings simulator to preview the fee or discount before saving.</li>
+          </ol>
+          <h3>Quote Request &amp; Catalog Lite</h3>
+          <ol>
+            <li>Open WooCommerce &gt; Quote Request and enable the quote workflow.</li>
+            <li>Turn on Catalog Mode if prices or Add to Cart should stay hidden.</li>
+            <li>Add <code>[qrcl_quote_list]</code> to a page and optionally <code>[qrcl_quote_count]</code> for the floating badge.</li>
+          </ol>
+        </article>
+
+        <article class="legal-card" id="guests" style="max-width:none;">
+          <h2>Hiding prices for guests</h2>
+          <p>Two plugins can hide prices, for different store goals.</p>
+          <ul>
+            <li><strong>Wholesale Lite</strong> can hide prices and disable Add to Cart for logged-out visitors, replacing the price with a customizable notice and login link such as “Login to view prices”.</li>
+            <li><strong>Quote Request Lite</strong> Catalog Mode can hide prices on quote-enabled products and replace Add to Cart with Add to Quote, for every visitor in that catalog flow.</li>
+          </ul>
+          <p>Wholesale-only products and categories in Wholesale Lite stay hidden from retail customers in shop archives, search results, and direct URLs.</p>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div><h2>Docs</h2><p>Guides for the three free cores.</p></div>
+          <div><h3>Plugins</h3><ul class="footer-links"><li><a href="/wholesale/">Wholesale Lite</a></li><li><a href="/quote-request/">Quote Request Lite</a></li><li><a href="/checkout-fees/">Checkout Fees Lite</a></li></ul></div>
+          <div><h3>Legal</h3><ul class="footer-links"><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/lgpd/">LGPD notice</a></li></ul></div>
+        </div>
+      </div>
+    </footer>
+    <script src="/app.js"></script>
+  </body>
+</html>
